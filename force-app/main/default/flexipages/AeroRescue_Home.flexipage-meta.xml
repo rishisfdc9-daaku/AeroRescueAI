@@ -4,15 +4,27 @@
         <itemInstances>
             <componentInstance>
                 <componentName>aeroDashboard</componentName>
-                <identifier>8d549bc7-5f98-45c8-b93c-4c3099091b6a</identifier>
+                <identifier>aeroDashboard_home</identifier>
             </componentInstance>
         </itemInstances>
-        <name>main</name>
+        <name>top</name>
+        <type>Region</type>
+    </flexiPageRegions>
+    <flexiPageRegions>
+        <name>bottomLeft</name>
+        <type>Region</type>
+    </flexiPageRegions>
+    <flexiPageRegions>
+        <name>bottomRight</name>
+        <type>Region</type>
+    </flexiPageRegions>
+    <flexiPageRegions>
+        <name>sidebar</name>
         <type>Region</type>
     </flexiPageRegions>
     <masterLabel>AeroRescue Home</masterLabel>
     <template>
-        <name>flexipage:defaultAppHomeTemplate</name>
+        <name>home:desktopTemplate</name>
     </template>
     <type>HomePage</type>
 </FlexiPage>

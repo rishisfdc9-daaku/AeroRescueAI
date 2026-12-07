@@ -5,60 +5,9 @@
     <type>Picklist</type>
     <valueSet><valueSetDefinition>
         <sorted>false</sorted>
-        <value><fullName>R</fullName><default>false</default><label>R</label></value>
-        <value><fullName>e</fullName><default>false</default><label>e</label></value>
-        <value><fullName>b</fullName><default>false</default><label>b</label></value>
-        <value><fullName>o</fullName><default>false</default><label>o</label></value>
-        <value><fullName>o</fullName><default>false</default><label>o</label></value>
-        <value><fullName>k</fullName><default>false</default><label>k</label></value>
-        <value><fullName>i</fullName><default>false</default><label>i</label></value>
-        <value><fullName>n</fullName><default>false</default><label>n</label></value>
-        <value><fullName>g</fullName><default>false</default><label>g</label></value>
-    </valueSetDefinition></valueSet>
-    <valueSet><valueSetDefinition>
-        <sorted>false</sorted>
-        <value><fullName>R</fullName><default>false</default><label>R</label></value>
-        <value><fullName>e</fullName><default>false</default><label>e</label></value>
-        <value><fullName>f</fullName><default>false</default><label>f</label></value>
-        <value><fullName>u</fullName><default>false</default><label>u</label></value>
-        <value><fullName>n</fullName><default>false</default><label>n</label></value>
-        <value><fullName>d</fullName><default>false</default><label>d</label></value>
-    </valueSetDefinition></valueSet>
-    <valueSet><valueSetDefinition>
-        <sorted>false</sorted>
-        <value><fullName>A</fullName><default>false</default><label>A</label></value>
-        <value><fullName>c</fullName><default>false</default><label>c</label></value>
-        <value><fullName>c</fullName><default>false</default><label>c</label></value>
-        <value><fullName>o</fullName><default>false</default><label>o</label></value>
-        <value><fullName>m</fullName><default>false</default><label>m</label></value>
-        <value><fullName>m</fullName><default>false</default><label>m</label></value>
-        <value><fullName>o</fullName><default>false</default><label>o</label></value>
-        <value><fullName>d</fullName><default>false</default><label>d</label></value>
-        <value><fullName>a</fullName><default>false</default><label>a</label></value>
-        <value><fullName>t</fullName><default>false</default><label>t</label></value>
-        <value><fullName>i</fullName><default>false</default><label>i</label></value>
-        <value><fullName>o</fullName><default>false</default><label>o</label></value>
-        <value><fullName>n</fullName><default>false</default><label>n</label></value>
-    </valueSetDefinition></valueSet>
-    <valueSet><valueSetDefinition>
-        <sorted>false</sorted>
-        <value><fullName>S</fullName><default>false</default><label>S</label></value>
-        <value><fullName>p</fullName><default>false</default><label>p</label></value>
-        <value><fullName>e</fullName><default>false</default><label>e</label></value>
-        <value><fullName>c</fullName><default>false</default><label>c</label></value>
-        <value><fullName>i</fullName><default>false</default><label>i</label></value>
-        <value><fullName>a</fullName><default>false</default><label>a</label></value>
-        <value><fullName>l</fullName><default>false</default><label>l</label></value>
-        <value><fullName> </fullName><default>false</default><label> </label></value>
-        <value><fullName>A</fullName><default>false</default><label>A</label></value>
-        <value><fullName>s</fullName><default>false</default><label>s</label></value>
-        <value><fullName>s</fullName><default>false</default><label>s</label></value>
-        <value><fullName>i</fullName><default>false</default><label>i</label></value>
-        <value><fullName>s</fullName><default>false</default><label>s</label></value>
-        <value><fullName>t</fullName><default>false</default><label>t</label></value>
-        <value><fullName>a</fullName><default>false</default><label>a</label></value>
-        <value><fullName>n</fullName><default>false</default><label>n</label></value>
-        <value><fullName>c</fullName><default>false</default><label>c</label></value>
-        <value><fullName>e</fullName><default>false</default><label>e</label></value>
+        <value><fullName>Rebooking</fullName><default>false</default><label>Rebooking</label></value>
+        <value><fullName>Refund</fullName><default>false</default><label>Refund</label></value>
+        <value><fullName>Accommodation</fullName><default>false</default><label>Accommodation</label></value>
+        <value><fullName>Special Assistance</fullName><default>false</default><label>Special Assistance</label></value>
     </valueSetDefinition></valueSet>
 </CustomField>

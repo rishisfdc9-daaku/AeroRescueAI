@@ -4,5 +4,5 @@
     <label>Flight</label>
     <type>Lookup</type>
     <referenceTo>Flight__c</referenceTo>
-    <relationshipName>Flights</relationshipName>
+    <relationshipName>Disruptions</relationshipName>
 </CustomField>

@@ -2,5 +2,5 @@
 <CustomTab xmlns="http://soap.sforce.com/2006/04/metadata">
     <flexiPage>AeroRescue_Operations_Center</flexiPage>
     <label>AeroRescue Operations Center</label>
-    <type>LightningPageTab</type>
+    <motif>Custom53: Bell</motif>
 </CustomTab>
