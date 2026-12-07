@@ -1,0 +1,36 @@
+<template>
+    <lightning-card title="AeroRescue Operations Center" icon-name="standard:dashboard">
+        <div class="slds-p-around_medium">
+            <div class="slds-grid slds-gutters">
+                <div class="slds-col">
+                    <div class="metric">
+                        <p>Disrupted Flights</p>
+                        <h1>{disruptedCount}</h1>
+                    </div>
+                </div>
+                <div class="slds-col">
+                    <div class="metric">
+                        <p>Cancelled Flights</p>
+                        <h1>{cancelledCount}</h1>
+                    </div>
+                </div>
+                <div class="slds-col">
+                    <div class="metric">
+                        <p>Delayed Flights</p>
+                        <h1>{delayedCount}</h1>
+                    </div>
+                </div>
+            </div>
+            <lightning-button label="Refresh Flights" onclick={handleRefresh}></lightning-button>
+            <template lwc:if={error}>
+                <p class="slds-text-color_error">{error}</p>
+            </template>
+            <lightning-datatable
+                key-field="Id"
+                data={flights}
+                columns={columns}
+                hide-checkbox-column>
+            </lightning-datatable>
+        </div>
+    </lightning-card>
+</template>

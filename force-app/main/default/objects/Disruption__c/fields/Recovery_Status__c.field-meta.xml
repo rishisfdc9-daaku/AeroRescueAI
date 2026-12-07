@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Recovery_Status__c</fullName>
+    <label>Recovery Status</label>
+    <type>Picklist</type>
+    <valueSet><valueSetDefinition>
+        <sorted>false</sorted>
+        <value><fullName>D</fullName><default>false</default><label>D</label></value>
+        <value><fullName>e</fullName><default>false</default><label>e</label></value>
+        <value><fullName>t</fullName><default>false</default><label>t</label></value>
+        <value><fullName>e</fullName><default>false</default><label>e</label></value>
+        <value><fullName>c</fullName><default>false</default><label>c</label></value>
+        <value><fullName>t</fullName><default>false</default><label>t</label></value>
+        <value><fullName>e</fullName><default>false</default><label>e</label></value>
+        <value><fullName>d</fullName><default>false</default><label>d</label></value>
+    </valueSetDefinition></valueSet>
+    <valueSet><valueSetDefinition>
+        <sorted>false</sorted>
+        <value><fullName>I</fullName><default>false</default><label>I</label></value>
+        <value><fullName>n</fullName><default>false</default><label>n</label></value>
+        <value><fullName> </fullName><default>false</default><label> </label></value>
+        <value><fullName>P</fullName><default>false</default><label>P</label></value>
+        <value><fullName>r</fullName><default>false</default><label>r</label></value>
+        <value><fullName>o</fullName><default>false</default><label>o</label></value>
+        <value><fullName>g</fullName><default>false</default><label>g</label></value>
+        <value><fullName>r</fullName><default>false</default><label>r</label></value>
+        <value><fullName>e</fullName><default>false</default><label>e</label></value>
+        <value><fullName>s</fullName><default>false</default><label>s</label></value>
+        <value><fullName>s</fullName><default>false</default><label>s</label></value>
+    </valueSetDefinition></valueSet>
+    <valueSet><valueSetDefinition>
+        <sorted>false</sorted>
+        <value><fullName>R</fullName><default>false</default><label>R</label></value>
+        <value><fullName>e</fullName><default>false</default><label>e</label></value>
+        <value><fullName>c</fullName><default>false</default><label>c</label></value>
+        <value><fullName>o</fullName><default>false</default><label>o</label></value>
+        <value><fullName>v</fullName><default>false</default><label>v</label></value>
+        <value><fullName>e</fullName><default>false</default><label>e</label></value>
+        <value><fullName>r</fullName><default>false</default><label>r</label></value>
+        <value><fullName>i</fullName><default>false</default><label>i</label></value>
+        <value><fullName>n</fullName><default>false</default><label>n</label></value>
+        <value><fullName>g</fullName><default>false</default><label>g</label></value>
+    </valueSetDefinition></valueSet>
+    <valueSet><valueSetDefinition>
+        <sorted>false</sorted>
+        <value><fullName>R</fullName><default>false</default><label>R</label></value>
+        <value><fullName>e</fullName><default>false</default><label>e</label></value>
+        <value><fullName>s</fullName><default>false</default><label>s</label></value>
+        <value><fullName>o</fullName><default>false</default><label>o</label></value>
+        <value><fullName>l</fullName><default>false</default><label>l</label></value>
+        <value><fullName>v</fullName><default>false</default><label>v</label></value>
+        <value><fullName>e</fullName><default>false</default><label>e</label></value>
+        <value><fullName>d</fullName><default>false</default><label>d</label></value>
+    </valueSetDefinition></valueSet>
+</CustomField>
