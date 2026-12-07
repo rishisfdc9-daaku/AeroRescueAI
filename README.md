@@ -15,6 +15,7 @@ Flight AR-101, Hyderabad to London, is cancelled. 280 passengers are affected, 8
 | Area | Contents |
 |---|---|
 | Salesforce DX project | `force-app/` — Apex, trigger, custom objects, Flow, LWC dashboard, permission sets, Named Credential |
+| Lightning app + pages | `force-app/` — AeroRescue AI app, Operations Center App Page and Home page, dashboard hero and route-map static resource |
 | Agentforce | `agentforce/` — agent instructions, action definitions, test conversations |
 | Prompt templates | `prompt-templates/` — sentiment analysis, disruption communication, operations summary |
 | Python working model | `aerorescue/` + `demo/` — runs end to end with plain `python3`, standard library only |
@@ -61,7 +62,7 @@ sf apex run test --target-org AeroRescueDev --class-names FlightRiskEngineTest \
   --result-format human --code-coverage --wait 10
 ```
 
-Then create the Agentforce agents and topics from `agentforce/`, point the `Aviation_API` Named Credential at the mock server or a licensed provider, and add the `aeroDashboard` component to an App or Home page. Agentforce, Einstein AI, Data Cloud and Experience Cloud availability depends on the org's licences.
+Then create the Agentforce agents and topics from `agentforce/`, point the `Aviation_API` Named Credential at the mock server or a licensed provider, and open the AeroRescue AI app — the Operations Center page already shows the dashboard, with its hero photo at the top. A Home-page variant of the dashboard is included too; assign it as the default Home page in App Builder if you want it there. Agentforce, Einstein AI, Data Cloud and Experience Cloud availability depends on the org's licences.
 
 ## Safety and limits
 
@@ -82,9 +83,14 @@ AeroRescueAI/
     triggers/           FlightDisruptionTrigger
     objects/            Flight__c, Booking__c, Disruption__c, Recovery_Request__c
     flows/              Passenger_Disruption_Management
-    lwc/aeroDashboard/  Operations Center dashboard
+    lwc/aeroDashboard/  Operations Center dashboard (hero banner from static resource)
+    flexipages/         AeroRescue Operations Center (App Page), AeroRescue Home
+    tabs/               Operations Center Lightning Page Tab
+    applications/       AeroRescue AI app
+    staticresources/    AeroRescueImages (hero photo + HYD → LHR route map)
     permissionsets/     AeroRescue_Operations, AeroRescue_Agent
     namedCredentials/   Aviation_API
+  assets/               hero.png, route-map.png and the scripts that drew them
   agentforce/           agent-instructions.md, action-definitions.md, test-conversations.md
   prompt-templates/     sentiment, disruption communication, operations summary
   aerorescue/           Python working model (risk, alternatives, rebooking, API, models)

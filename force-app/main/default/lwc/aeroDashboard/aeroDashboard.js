@@ -1,6 +1,7 @@
 import { LightningElement, wire } from 'lwc';
 import getDisruptedFlights from '@salesforce/apex/AeroDashboardController.getDisruptedFlights';
 import { refreshApex } from '@salesforce/apex';
+import aeroRescueImages from '@salesforce/resourceUrl/AeroRescueImages';
 
 const COLUMNS = [
     { label: 'Flight', fieldName: 'Flight_Number__c' },
@@ -27,6 +28,10 @@ export default class AeroDashboard extends LightningElement {
             this.error = 'Unable to retrieve flights.';
             this.flights = [];
         }
+    }
+
+    get heroUrl() {
+        return aeroRescueImages + '/hero.png';
     }
 
     get disruptedCount() {
